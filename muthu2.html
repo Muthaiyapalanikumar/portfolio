@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muthaiya P</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#e0f7fa;
+      --card:#ffffff;
+      --accent:#00bcd4;
+      --text:#263238;
+      --muted:#607d8b;
+      --shadow:rgba(0,0,0,0.15);
+      --gradient:linear-gradient(135deg, #00bcd4, #2196f3);
+    }
+    *{box-sizing:border-box;}
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:var(--bg);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+    .resume{
+      background:var(--card);
+      width:90%;
+      max-width:1000px;
+      box-shadow:0 10px 40px var(--shadow);
+      border-radius:20px;
+      overflow:hidden;
+      position:relative;
+      animation:fadeInUp 1s ease both;
+      display:grid;
+      grid-template-columns: 1fr 320px;
+    }
+    @keyframes fadeInUp {
+      from{opacity:0;transform:translateY(40px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    .left{
+      padding:40px;
+      position:relative;
+    }
+    .right{
+      background:var(--gradient);
+      color:#fff;
+      padding:40px 30px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+    header h1{
+      margin:0;
+      font-size:2rem;
+      font-weight:700;
+      color:var(--text);
+      animation:slideIn 1s ease;
+    }
+    @keyframes slideIn{
+      from{opacity:0;transform:translateX(-30px)}
+      to{opacity:1;transform:translateX(0)}
+    }
+    header p{
+      color:var(--muted);
+      margin:4px 0 20px 0;
+      font-weight:500;
+    }
+    .summary{
+      color:var(--text);
+      line-height:1.6;
+      margin-bottom:20px;
+      animation:fadeIn 1.2s ease both;
+    }
+    @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+
+    h3{
+      color:var(--accent);
+      text-transform:uppercase;
+      font-size:14px;
+      letter-spacing:1px;
+      margin-bottom:8px;
+      font-weight:700;
+      animation:slideUp 1s ease;
+    }
+    @keyframes slideUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+
+    .job{margin-bottom:16px;}
+    .job strong{color:var(--text);}
+    .job p{margin:4px 0;color:var(--muted);}
+
+    .skills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+      margin-top:8px;
+    }
+    .skill{
+      background:#e0f2f1;
+      color:var(--text);
+      padding:6px 10px;
+      border-radius:12px;
+      font-size:13px;
+      animation:bounceIn 1s ease both;
+    }
+    @keyframes bounceIn{
+      0%{transform:scale(0.5);opacity:0;}
+      60%{transform:scale(1.1);opacity:1;}
+      100%{transform:scale(1);}
+    }
+
+    .photo{
+      width:100px;
+      height:100px;
+      border-radius:50%;
+      background:#fff;
+      overflow:hidden;
+      border:3px solid #fff;
+      box-shadow:0 4px 20px rgba(0,0,0,0.3);
+      animation:rotateIn 1s ease both;
+    }
+    @keyframes rotateIn{from{transform:rotate(-180deg);opacity:0;}to{transform:rotate(0);opacity:1;}}
+
+    .contact p{margin:6px 0;display:flex;align-items:center;gap:6px;font-weight:500;}
+    .contact a{color:#fff;text-decoration:none;}
+
+    .portfolio{
+      margin-top:20px;
+    }
+    .portfolio-grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:10px;
+    }
+    .thumb{
+      background:#fff;
+      color:var(--accent);
+      border-radius:10px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:600;
+      height:80px;
+      transition:all 0.4s ease;
+      cursor:pointer;
+    }
+    .thumb:hover{
+      background:var(--accent);
+      color:#fff;
+      transform:scale(1.05);
+    }
+
+    .download-btn{
+      background:#fff;
+      color:var(--accent);
+      border:none;
+      padding:10px 16px;
+      border-radius:20px;
+      font-weight:600;
+      cursor:pointer;
+      margin-top:20px;
+      transition:0.3s;
+    }
+    .download-btn:hover{background:rgba(255,255,255,0.8);transform:scale(1.05);}
+
+    @media(max-width:850px){
+      .resume{grid-template-columns:1fr;}
+      .right{order:-1;text-align:center;}
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <div class="left">
+      <header>
+        <h1>Muthaiya P</h1>
+        <p>Creative Fresher UI/UX Designer</p>
+      </header>
+      <div class="summary">
+        Passionate and detail-oriented fresher designer focused on crafting engaging user experiences and visual stories. Skilled in Figma, Adobe tools, and responsive layouts with a strong eye for color and typography.
+      </div>
+
+      <section>
+        <h3>Projects</h3>
+        <div class="job">
+          <strong>Food Delivery App UI (Figma)</strong>
+          <p>Designed a user-friendly app flow focusing on minimal navigation and appealing visuals.</p>
+        </div>
+        <div class="job">
+          <strong>Brand Identity – Coffee House</strong>
+          <p>Developed logo, packaging, and visual theme for a café using Illustrator and Photoshop.</p>
+        </div>
+      </section>
+
+      <section>
+        <h3>Education</h3>
+        <div class="job">
+          <strong>Bachelor of Design (Visual Communication)</strong>
+          <p>XYZ University | 2024</p>
+        </div>
+      </section>
+
+      <section>
+        <h3>Skills</h3>
+        <div class="skills">
+          <div class="skill">Figma</div>
+          <div class="skill">Photoshop</div>
+          <div class="skill">Illustrator</div>
+          <div class="skill">Canva</div>
+          <div class="skill">Wireframing</div>
+          <div class="skill">Typography</div>
+          <div class="skill">Branding</div>
+        </div>
+      </section>
+    </div>
+
+    <div class="right">
+      <div style="text-align:center;">
+        <div class="photo"></div>
+        <h2 style="margin-top:10px;">Muthaiya P</h2>
+        <p style="opacity:0.8;">UI/UX & Graphic Designer</p>
+      </div>
+
+      <div class="contact">
+        <p>📞 <a href="tel:+919876543210">+91 9952889130</a></p>
+        <p>✉️ <a href="mailto:youremail@email.com">youremail@email.com</a></p>
+        <p>🌐 <a href="#">behance.net/yourprofile</a></p>
+        <p>📍 Kalingarayanpalayam, Bhavani, Erode-638301</p>
+      </div>
+
+      <div class="portfolio">
+        <h3>Portfolio</h3>
+        <div class="portfolio-grid">
+          <div class="thumb">App UI</div>
+          <div class="thumb">Logo Kit</div>
+          <div class="thumb">Poster</div>
+          <div class="thumb">Brand Kit</div>
+        </div>
+      </div>
+
+      <button class="download-btn" onclick="window.print()">⬇️ Download Resume</button>
+    </div>
+  </div>
+</body>
+</html>
